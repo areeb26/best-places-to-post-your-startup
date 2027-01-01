@@ -86,6 +86,7 @@ Company and startup databases used by investors, journalists and partners.
 
 Software directories, alternatives sites and B2B review platforms.
 
+- [AffiliList](https://www.affililist.com/submit) - **Paid ($39 one-time)**. Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs for startups promoting partner programs.
 - [Agency Spotter](https://www.agencyspotter.com) - **Freemium**. Agency directory used by marketers to shortlist agencies. The free plan includes a portfolio and client reviews; promoted placement is paid. [Submit](https://www.agencyspotter.com/agency-signup)
 - [Alternative.me](https://alternative.me) - **Free**. Long-running software alternatives directory; submit from the dashboard after creating an account. [Submit](https://alternative.me/how-to/submit-software/)
 - [AlternativeTo](https://alternativeto.net) - **Free**. Large, moderated software-alternatives site. New listings go through a review queue. [Submit](https://alternativeto.net/add-app/) _Links: Nofollow._
